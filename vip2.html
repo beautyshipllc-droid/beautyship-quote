@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Beauty Ship Express VIP2 代购会员 快递费与商品报价计算器 V7.8</title>
+<title>Beauty Ship Express VIP2 代购会员 快递费与商品报价计算器 V7.9</title>
 <style>
 :root{--blue:#0969da;--dark:#0f1b2d;--muted:#667085;--line:#d9e2ef;--bg:#f3f7ff;--card:#fff;--soft:#eef5ff;--danger:#d21f52;}
 *{box-sizing:border-box}
@@ -84,13 +84,13 @@ details.more .more-body{padding:14px}
 .packing-line:last-child{margin-bottom:0}
 .packing-line .packing-title{margin-bottom:5px;color:#0969da}
 
-/* V7.8 result cards: unified title → content structure */
+/* V7.9 result cards: unified title → content structure */
 .total-card{min-height:96px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .copy-total-card{min-height:96px;background:#EFF6FF;border:1px solid #BFDBFE;color:#DC2626;border-radius:18px;padding:16px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;line-height:1.15;box-shadow:0 6px 14px rgba(9,105,218,.08);white-space:normal;gap:7px}
 .copy-total-label{color:#667085;margin:0;font-size:13px;font-weight:800;line-height:1.25;text-align:center}
 .copy-total-action{font-size:32px;font-weight:1000;color:#DC2626;line-height:1;white-space:nowrap}
 .copy-total-icon,.copy-total-text{display:none}
-/* V7.8 top packing entry: single-layer card, no pill-in-pill */
+/* V7.9 top packing entry: single-layer card, no pill-in-pill */
 .header-packing{min-width:220px;max-width:360px;margin-top:4px;border:1px solid #BFDBFE;background:#F8FBFF;border-radius:18px;overflow:hidden;box-shadow:0 6px 14px rgba(9,105,218,.06)}
 .header-packing summary{border:0!important;border-radius:0!important;background:#F8FBFF!important;box-shadow:none!important;padding:14px 16px!important;text-align:center;line-height:1.35;color:#2563EB;font-weight:900}
 .header-packing[open] summary{border-radius:0!important;border-bottom:1px solid #BFDBFE!important}
@@ -133,7 +133,7 @@ details.more .more-body{padding:14px}
 @media(max-width:768px){.field-hint{font-size:12px;margin-top:7px}}
 @media(max-width:360px){.card{padding:18px 12px}label{font-size:13px}select,input{font-size:15px;padding:0 8px}.field-card{padding:9px}.total-rmb{font-size:25px}.total-usd{font-size:20px}}
 
-/* V7.8 copy success toast - safe */
+/* V7.9 copy success toast - safe */
 .copy-toast{
   position:fixed;
   left:50%;
@@ -159,7 +159,7 @@ details.more .more-body{padding:14px}
 }
 
 
-/* V7.8 safety reminders */
+/* V7.9 safety reminders */
 .weight-alert{
   display:none;
   margin-top:8px;
@@ -185,7 +185,7 @@ details.more .more-body{padding:14px}
 }
 
 
-/* V7.8 value and rule emphasis */
+/* V7.9 value and rule emphasis */
 .value-alert{
   display:none;
   margin-top:8px;
@@ -205,14 +205,14 @@ details.more .more-body{padding:14px}
 }
 
 
-/* V7.8 clear current ticket */
+/* V7.9 clear current ticket */
 .clear-ticket-wrap{grid-column:1/-1;display:flex;justify-content:center;margin:2px 0 2px}
 .clear-ticket-btn{height:42px;padding:0 18px;border-radius:999px;border:1px solid #CBD5E1;background:#F8FAFC;color:#475569;font-size:14px;font-weight:900;box-shadow:0 4px 12px rgba(15,55,110,.05)}
 .clear-ticket-btn:active{transform:scale(.98)}
 @media(max-width:768px){.clear-ticket-btn{height:38px;font-size:13px;padding:0 16px}.clear-ticket-wrap{margin:0}}
 
 
-/* V7.8 result area: 2 rows, 3:1 money/action layout */
+/* V7.9 result area: 2 rows, 3:1 money/action layout */
 .result-pair{
   display:flex;
   flex-direction:column;
@@ -273,7 +273,7 @@ details.more .more-body{padding:14px}
 }
 
 
-/* V7.8 result area compact adjustment */
+/* V7.9 result area compact adjustment */
 .result-pair{
   gap:8px !important;
   margin-bottom:14px !important;
@@ -321,14 +321,14 @@ details.more .more-body{padding:14px}
 }
 
 
-/* V7.8: move all route packing rules below full quote copy button */
+/* V7.9: move all route packing rules below full quote copy button */
 .below-copy-packing{
   margin-top:12px !important;
   margin-bottom:12px !important;
 }
 
 
-/* V7.8: label text adjustment */
+/* V7.9: label text adjustment */
 .label-stack{
   display:block;
   line-height:1.18;
@@ -350,7 +350,7 @@ details.more .more-body{padding:14px}
 }
 
 
-/* V7.8: all route packing rules always visible, no capsule */
+/* V7.9: all route packing rules always visible, no capsule */
 .all-rules-section{
   margin-top:12px;
   margin-bottom:12px;
@@ -392,7 +392,7 @@ details.more .more-body{padding:14px}
 }
 
 
-/* V7.8: all route packing rules default open, can manually collapse */
+/* V7.9: all route packing rules default open, can manually collapse */
 .all-rules-section{
   margin-top:12px !important;
   margin-bottom:12px !important;
@@ -453,7 +453,7 @@ details.more .more-body{padding:14px}
 }
 
 
-/* V7.8: exchange rate label hint */
+/* V7.9: exchange rate label hint */
 .label-hint{
   margin-left:6px;
   font-size:13px;
@@ -471,7 +471,7 @@ details.more .more-body{padding:14px}
 }
 
 
-/* V7.8: route select hint and darker arrow */
+/* V7.9: route select hint and darker arrow */
 .route-select-hint{
   margin-left:6px;
   font-size:13px;
@@ -509,7 +509,7 @@ select#route{
 <div class="top-head">
   <div class="title-block">
     <h1>Beauty Ship Express 美邮购</h1>
-    <div class="sub"><span class="member-level">VIP2 代购会员</span><span class="calc-version">｜快递费与商品报价计算器 V7.8</span></div>
+    <div class="sub"><span class="member-level">VIP2 代购会员</span><span class="calc-version">｜快递费与商品报价计算器 V7.9</span></div>
   </div>
 </div><hr>
 
@@ -609,12 +609,12 @@ select#route{
   <div class="packing-all-body" id="allPackingBox"></div>
 </details>
 
-<div class="notice">计费规则：A/B/C/C1/D/E/H 为实际计重，1.0磅起计费；超过1.0磅按实重收费。0.1磅为最小计费单位，不足0.1磅按0.1磅进位计算。W线为跳磅进位整取，2磅起计费；U线为跳磅进位整取，30磅起计费。特别说明：美元金额显示真实运费总价，包含国际运费、操作费/打包费、特殊地区派送费和身份证照片附加服务费，不包含商品价值、固定利润（USD）和固定利润（RMB）；最终客户报价请以人民币总价为准。美元兑人民币汇率会自动记住；每次刷新页面后，重量、商品价值、固定利润和操作费会自动归零。</div>
+<div class="notice">计费规则：A/B/C/C1/D/E/H/M 为实际计重，1.0磅起计费；超过1.0磅按实重收费。0.1磅为最小计费单位，不足0.1磅按0.1磅进位计算。其中M线仅适用于包裹总重量≥4.0磅、单票商品总价值≤$55；W线为跳磅进位整取，2磅起计费；U线为跳磅进位整取，30磅起计费。特别说明：美元金额显示真实运费总价，包含国际运费、操作费/打包费、特殊地区派送费和身份证照片附加服务费，不包含商品价值、固定利润（USD）和固定利润（RMB）；最终客户报价请以人民币总价为准。美元兑人民币汇率会自动记住；每次刷新页面后，重量、商品价值、固定利润和操作费会自动归零。</div>
 </div></div>
 <script>
 const MEMBER_TITLE="VIP2 代购会员";
-const VERSION='V7.8';
-const ROUTES=[{"code":"A","name":"普货/保健品/日用品/奶粉","rate":5.5,"minWeight":0},{"code":"B","name":"服装类","rate":5.5,"minWeight":0},{"code":"C","name":"二线护肤品/鞋服/饰品","rate":7.5,"minWeight":0},{"code":"C1","name":"二线箱包","rate":10.5,"minWeight":0},{"code":"E","name":"普通鞋类","rate":6.0,"minWeight":0},{"code":"D","name":"液体水奶","rate":5.5,"minWeight":0},{"code":"W","name":"普通手表","rate":10.0,"minWeight":2},{"code":"H","name":"小家电/胃药","rate":9.0,"minWeight":0},{"code":"U","name":"回国行李","rate":7.5,"minWeight":30}];
+const VERSION='V7.9';
+const ROUTES=[{"code":"A","name":"普货/保健品/日用品/奶粉","rate":5.5,"minWeight":0},{"code":"B","name":"服装类","rate":5.5,"minWeight":0},{"code":"C","name":"二线护肤品/鞋服/饰品","rate":7.5,"minWeight":0},{"code":"C1","name":"二线箱包","rate":10.5,"minWeight":0},{"code":"E","name":"普通鞋类","rate":6.0,"minWeight":0},{"code":"D","name":"液体水奶","rate":5.5,"minWeight":0},{"code":"M","name":"特惠重货【4磅以上$55内】","rate":4.5,"minWeight":0,"eligibleMinWeight":4,"valueLimit":55,"costRate":2.0},{"code":"W","name":"普通手表","rate":10.0,"minWeight":2},{"code":"H","name":"小家电/胃药","rate":9.0,"minWeight":0},{"code":"U","name":"回国行李","rate":7.5,"minWeight":30}];
 
 const PACKING_RULES={
   A:{title:'📦 A线装箱要求',rules:['同类品最多6件','混装最多4种商品','可混装食品、保健品、母婴用品','单票价值≤$140']},
@@ -624,6 +624,7 @@ const PACKING_RULES={
   D:{title:'📦 D线装箱要求',rules:['原箱水奶可寄（不可拆箱）','散装最多8瓶（946ml）','不可混装其他商品']},
   E:{title:'📦 E线装箱要求',rules:['每箱限1双鞋','不可混装其他商品','单票价值≤$100']},
   H:{title:'📦 H线装箱要求',rules:['电子产品最多1件','电子产品价值≤$200','胃药最多2组','需提供身份证资料']},
+  M:{title:'📦 M线装箱要求（特惠重货）',rules:['每箱仅限同款商品，最多2件','单票商品总价值≤$55','包裹总重量≥4磅']},
   W:{title:'📦 W线装箱要求',rules:['每箱限1块手表','单票价值≤$200','2磅起计费','整磅进位计费']},
   U:{title:'📦 U线装箱要求（回国行李）',rules:['仅限个人旧衣旧物','30磅起运','单箱≤50磅','不可寄全新商品','不可寄包包、液体、粉末','不可寄处方药、电子产品']}
 };
@@ -665,7 +666,7 @@ function updateMoreSummary(){
 function initAllPackingRules(){
   const box=$('allPackingBox');
   if(!box) return;
-  const order=['A','B','C','C1','D','E','H','W','U'];
+  const order=['A','B','C','C1','D','E','H','M','W','U'];
   box.innerHTML=order.map(code=>`<div class="packing-line">${packingHtml(PACKING_RULES[code])}</div>`).join('')+'<div class="packing-note">⚠️ 实际装箱要求以最新客服通知为准</div>';
 }
 
@@ -681,7 +682,7 @@ function init(){
     Object.keys(defaults).forEach(id=>localStorage.setItem(location.pathname+'_'+id,defaults[id]));
     localStorage.setItem(resetKey,VERSION);
   }
-  // V7.8：每次刷新页面，单票报价相关字段自动归零；汇率保留上次设置
+  // V7.9：每次刷新页面，单票报价相关字段自动归零；汇率保留上次设置
   ['weight','value','profitUsd','profitRmb','opFee'].forEach(id=>{
     const el=$(id);
     if(!el) return;
@@ -754,16 +755,32 @@ function billingWeight(w, r){
 function getValueLimit(r){
   if(!r) return 0;
   const limits={A:140,B:100,C:150,C1:300,E:100,H:200,W:200};
-  return limits[r.code]||0;
+  return r.valueLimit||limits[r.code]||0;
 }
 function updateValueLimitAlert(r,value){
   const box=$('valueLimitAlert');
-  if(box){box.style.display='none';box.innerText='';}
+  if(!box || !r){return;}
+  const limit=getValueLimit(r);
+  if(r.code==='M' && limit && value>limit){
+    box.innerText=`⚠️ M线单票商品总价值须≤$${limit}，当前商品价值超限，请更换其他线路。`;
+    box.style.display='block';
+  }else{
+    box.style.display='none';
+    box.innerText='';
+  }
 }
 
 function updateWeightRuleAlert(r,w,bill){
   const box=$('weightRuleAlert');
-  if(box){box.style.display='none';box.innerText='';}
+  if(!box || !r){return;}
+  const eligibleMin=r.eligibleMinWeight||0;
+  if(r.code==='M' && w>0 && eligibleMin>0 && w<eligibleMin){
+    box.innerText=`⚠️ M线仅适用于总重量≥${eligibleMin} lb的包裹，当前重量不足，请更换其他线路。`;
+    box.style.display='block';
+  }else{
+    box.style.display='none';
+    box.innerText='';
+  }
 }
 
 
@@ -782,14 +799,19 @@ function clearTicket(){
 
 function calc(silent=false){
   const r=ROUTES[parseInt($('route').value||0)]; updatePackingRules(); const w=num('weight');
-  const minW=r.minWeight||0; const bill=billingWeight(w,r); updateWeightRuleAlert(r,w,bill); const rawValue=num('value'); updateValueLimitAlert(r,rawValue); const value=w>0?rawValue:0, profitUsd=w>0?num('profitUsd'):0, profitRmb=w>0?num('profitRmb'):0, fx=num('fx')||6.8, op=w>0?num('opFee'):0;
+  const eligibleMin=r.eligibleMinWeight||0; const minW=r.minWeight||0; const bill=billingWeight(w,r); updateWeightRuleAlert(r,w,bill); const rawValue=num('value'); updateValueLimitAlert(r,rawValue);
+  const strictValueLimit=r.code==='M' ? getValueLimit(r) : 0;
+  if((w>0 && eligibleMin>0 && w<eligibleMin) || (strictValueLimit>0 && rawValue>strictValueLimit)){
+    $('result').style.display='none'; lastTotal=''; lastText=''; return false;
+  }
+  const value=w>0?rawValue:0, profitUsd=w>0?num('profitUsd'):0, profitRmb=w>0?num('profitRmb'):0, fx=num('fx')||6.8, op=w>0?num('opFee'):0;
   const specialFee=(w>0 && $('specialAreaFee') && $('specialAreaFee').checked)?3:0;
   const idPhotoServiceFee=(w>0 && $('idPhotoFee') && $('idPhotoFee').checked)?0.3:0;
   const freight=bill*r.rate; const usdCost=freight+op+specialFee+idPhotoServiceFee; const rmbTotal=(value+freight+op+specialFee+idPhotoServiceFee+profitUsd)*fx+profitRmb;
-  const mode=minW>0?`跳磅进位整取，${minW} lb起`:'实际计重，1.0 lb起，0.1 lb进位';
+  const mode=eligibleMin>0?`实际计重，${eligibleMin.toFixed(1)} lb起用，0.1 lb进位`:minW>0?`跳磅进位整取，${minW} lb起`:'实际计重，1.0 lb起，0.1 lb进位';
   $('rmbTotal').innerText=`¥${money(rmbTotal)}`; $('usdTotal').innerText=`$${money(usdCost)}`;
   const rows=[
-    ['当前线路',`${r.code}｜${r.name}`],['计费模式',mode],['起步重量',`${minW||1} lb`],['实际重量',`${money(w)} lb`],['计费重量',`${bill} lb`],['运费单价',`$${money(r.rate)}/lb（每磅）`],['国际运费',`$${money(freight)}`],['运费总价',`$${money(usdCost)}`],['商品价值',`$${money(value)}`],['操作费 / 打包费',`$${money(op)}`],...(specialFee>0?[['特殊地区派送费',`$${money(specialFee)}`]]:[]),...(idPhotoServiceFee>0?[['未提供身份证照片',`$${money(idPhotoServiceFee)}`]]:[]),['固定利润（USD 美元）',`$${money(profitUsd)}`],['固定利润（RMB 人民币）',`¥${money(profitRmb)}`],['美元兑人民币汇率',`${money(fx)}`]
+    ['当前线路',`${r.code}｜${r.name}`],['计费模式',mode],['起步重量',`${eligibleMin||minW||1} lb`],['实际重量',`${money(w)} lb`],['计费重量',`${bill} lb`],['运费单价',`$${money(r.rate)}/lb（每磅）`],['国际运费',`$${money(freight)}`],['运费总价',`$${money(usdCost)}`],['商品价值',`$${money(value)}`],['操作费 / 打包费',`$${money(op)}`],...(specialFee>0?[['特殊地区派送费',`$${money(specialFee)}`]]:[]),...(idPhotoServiceFee>0?[['未提供身份证照片',`$${money(idPhotoServiceFee)}`]]:[]),['固定利润（USD 美元）',`$${money(profitUsd)}`],['固定利润（RMB 人民币）',`¥${money(profitRmb)}`],['美元兑人民币汇率',`${money(fx)}`]
   ];
   $('detailTable').innerHTML=rows.map(([k,v])=>`<div class="row"><div class="k">${k}</div><div class="v">${v}</div></div>`).join('');
   $('result').style.display='block';
@@ -823,7 +845,7 @@ updatePackingRules();
 calc(true);
 
 
-// V7.8 copy success toast - safe
+// V7.9 copy success toast - safe
 let copyToastTimer = null;
 function showCopyToast(message){
   let toast = document.getElementById('copyToast');
