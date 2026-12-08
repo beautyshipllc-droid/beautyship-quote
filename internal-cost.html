@@ -609,22 +609,22 @@ select#route{
   <div class="packing-all-body" id="allPackingBox"></div>
 </details>
 
-<div class="notice">计费规则：A/B/C/C1/D/E/H/M 为实际计重，1.0磅起计费；超过1.0磅按实重收费。0.1磅为最小计费单位，不足0.1磅按0.1磅进位计算。其中M线仅适用于包裹总重量≥4.0磅、单票商品总价值≤$55；W线为跳磅进位整取，2磅起计费；U线为跳磅进位整取，30磅起计费。特别说明：美元金额显示真实运费总价，包含国际运费、操作费/打包费、特殊地区派送费和身份证照片附加服务费，不包含商品价值、固定利润（USD）和固定利润（RMB）；最终客户报价请以人民币总价为准。美元兑人民币汇率会自动记住；每次刷新页面后，重量、商品价值、固定利润和操作费会自动归零。</div>
+<div class="notice">计费规则：A/B/C/C1/D/E/H/M 为实际计重，1.0磅起计费；超过1.0磅按实重收费。0.1磅为最小计费单位，不足0.1磅按0.1磅进位计算。其中M线仅适用于包裹总重量≥4.0磅、单票商品总价值≤$45；W线为跳磅进位整取，2磅起计费；U线为跳磅进位整取，30磅起计费。特别说明：美元金额显示真实运费总价，包含国际运费、操作费/打包费、特殊地区派送费和身份证照片附加服务费，不包含商品价值、固定利润（USD）和固定利润（RMB）；最终客户报价请以人民币总价为准。美元兑人民币汇率会自动记住；每次刷新页面后，重量、商品价值、固定利润和操作费会自动归零。</div>
 </div></div>
 <script>
 const MEMBER_TITLE="内部成本价版";
 const VERSION='V7.9';
-const ROUTES=[{"code":"A","name":"普货/保健品/日用品/奶粉","rate":2.5,"minWeight":0},{"code":"B","name":"服装类","rate":2.5,"minWeight":0},{"code":"C","name":"二线护肤品/鞋服/饰品","rate":4.3,"minWeight":0},{"code":"C1","name":"二线箱包","rate":5.5,"minWeight":0},{"code":"E","name":"普通鞋类","rate":2.5,"minWeight":0},{"code":"D","name":"液体水奶","rate":3.2,"minWeight":0},{"code":"M","name":"特惠重货【4磅以上$55内】","rate":2.0,"minWeight":0,"eligibleMinWeight":4,"valueLimit":55,"costRate":2.0},{"code":"W","name":"普通手表","rate":6.7,"minWeight":2},{"code":"H","name":"小家电/胃药","rate":5.8,"minWeight":0},{"code":"U","name":"回国行李","rate":5.5,"minWeight":30}];
+const ROUTES=[{"code":"A","name":"普货/保健品/日用品/奶粉","rate":2.5,"minWeight":0},{"code":"B","name":"服装类","rate":2.5,"minWeight":0},{"code":"C","name":"二线护肤品/鞋服/饰品","rate":4.3,"minWeight":0},{"code":"C1","name":"二线箱包","rate":5.5,"minWeight":0},{"code":"E","name":"普通鞋类","rate":2.5,"minWeight":0},{"code":"D","name":"液体水奶","rate":3.2,"minWeight":0},{"code":"M","name":"特惠重货【4磅以上$45内】","rate":2.0,"minWeight":0,"eligibleMinWeight":4,"valueLimit":45,"costRate":2.0},{"code":"W","name":"普通手表","rate":6.7,"minWeight":2},{"code":"H","name":"小家电/胃药","rate":5.8,"minWeight":0},{"code":"U","name":"回国行李","rate":5.5,"minWeight":30}];
 
 const PACKING_RULES={
-  A:{title:'📦 A线装箱要求',rules:['同类品最多6件','混装最多4种商品','可混装食品、保健品、母婴用品','单票价值≤$140']},
+  A:{title:'📦 A线装箱要求',rules:['同类品最多6件','混装最多4种商品','可混装食品、保健品、母婴用品','单票价值≤$120']},
   B:{title:'📦 B线装箱要求',rules:['T恤最多4件','长裤/衬衫最多2件','外套最多1件','单票价值≤$100']},
   C:{title:'📦 C线装箱要求',rules:['化妆品最多2件（或1套）','饰品/衣服最多1件','拉夫劳伦（Polo）最多2件','包裹重量≤6磅','单票价值≤$150']},
   C1:{title:'📦 C1线装箱要求',rules:['每箱限1个包','仅限二线品牌箱包','单票价值≤$300']},
   D:{title:'📦 D线装箱要求',rules:['原箱水奶可寄（不可拆箱）','散装最多8瓶（946ml）','不可混装其他商品']},
   E:{title:'📦 E线装箱要求',rules:['每箱限1双鞋','不可混装其他商品','单票价值≤$100']},
   H:{title:'📦 H线装箱要求',rules:['电子产品最多1件','电子产品价值≤$200','胃药最多2组','需提供身份证资料']},
-  M:{title:'📦 M线装箱要求（特惠重货）',rules:['每箱仅限同款商品，最多2件','单票商品总价值≤$55','包裹总重量≥4磅']},
+  M:{title:'📦 M线装箱要求（特惠重货）',rules:['每箱仅限同款商品，最多2件','单票商品总价值≤$45','包裹总重量≥4磅']},
   W:{title:'📦 W线装箱要求',rules:['每箱限1块手表','单票价值≤$200','2磅起计费','整磅进位计费']},
   U:{title:'📦 U线装箱要求（回国行李）',rules:['仅限个人旧衣旧物','30磅起运','单箱≤50磅','不可寄全新商品','不可寄包包、液体、粉末','不可寄处方药、电子产品']}
 };
@@ -754,7 +754,7 @@ function billingWeight(w, r){
 
 function getValueLimit(r){
   if(!r) return 0;
-  const limits={A:140,B:100,C:150,C1:300,E:100,H:200,W:200};
+  const limits={A:120,B:100,C:150,C1:300,E:100,H:200,W:200};
   return r.valueLimit||limits[r.code]||0;
 }
 function updateValueLimitAlert(r,value){
